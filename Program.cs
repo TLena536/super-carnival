@@ -73,7 +73,7 @@ namespace KonzolosRajzolo
         static void Main(string[] args)
         {
 
-z
+
             Console.OutputEncoding = Encoding.UTF8;
 
 
